@@ -1,0 +1,6 @@
+Drop your PDF files in this folder, then run:
+
+    python cli.py ingest --src data/sample
+
+Any mix of text-heavy PDFs, notices, and scanned/tabular documents works —
+scanned pages are routed through the OCR fallback automatically.

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Built artifacts
+index/
+data/sample/*.pdf
+!data/sample/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
